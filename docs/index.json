@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Quick phrases",
+    "zh": "快捷短语"
+  },
+  "plugins": [
+    {
+      "name": "dsh-quick-phrases",
+      "title": {
+        "en": "Quick phrases",
+        "zh": "快捷短语"
+      },
+      "description": {
+        "en": "A lightning button on the right of the composer opens a table of up to 20 shortcuts. Insert at the caret, edit, delete, drag to reorder, batch manage, search, and send immediately.",
+        "zh": "输入框右侧的闪电按钮打开表格式短语面板，最多 20 条；支持插入光标处、编辑、删除、拖动排序、批量管理、搜索与立即发送。"
+      },
+      "icon": "icons/icon.svg",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796477556,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
