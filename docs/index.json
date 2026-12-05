@@ -21,7 +21,9 @@
           "version": "0.2.0",
           "publishTimestamp": 1796477556,
           "source": {
-            "type": "npm"
+            "type": "git",
+            "url": "https://github.com/tomcland-ai/dsh-quick-phrases",
+            "commit": "dd52f57a8fd8c1a9f6c16dee19442f6144e8f5ec"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
