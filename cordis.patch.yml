@@ -1,0 +1,5 @@
+# 快捷短语：一个包同时挂上宿主半区（index.js，负责存储与路由）
+# 和浏览器半区（client.js，负责按钮、面板与追加到输入框）。
+- insert:
+    - id: quick-phrases
+      name: 'dsh-quick-phrases'

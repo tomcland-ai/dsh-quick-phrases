@@ -1,0 +1,48 @@
+{
+  "name": "dsh-quick-phrases",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Quick phrases: a lightning button on the right of the composer opens a table of up to 20 shortcuts; insert at the caret, edit, delete, drag to reorder, batch manage, search, and send immediately. 快捷短语：输入框右侧的闪电按钮打开表格式短语面板，最多 20 条；支持插入光标处、编辑、删除、拖动排序、批量管理、搜索与立即发送。",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "quick-phrases",
+    "composer",
+    "snippets"
+  ]
+}
