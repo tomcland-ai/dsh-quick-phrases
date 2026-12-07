@@ -28,6 +28,18 @@
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
           }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1796651160,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tomcland-ai/dsh-quick-phrases",
+            "commit": "PLACEHOLDER"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
         }
       ]
     }
