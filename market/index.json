@@ -33,7 +33,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/tomcland-ai/dsh-quick-phrases",
-            "commit": "PLACEHOLDER"
+            "commit": "3e8d3b4d62f74c965b3dd18d0208794f1abdd5c4"
           },
           "engines": {
             "dsh": ">=0.2.0 <0.3.0"
